@@ -1,0 +1,304 @@
+*{
+    margin: 0;
+    padding: 0; 
+    font-family:arial;
+    overflow-x: hidden;
+}
+
+/* Navbar Container and styles */
+.navbar{
+    background-color: rgba(239, 238, 238, 0.9);
+    position:fixed;
+    top:0;
+    width: 100%;
+    height: auto;
+    padding: 0.5rem;
+    z-index: 3;
+}
+
+.navbar .logo{
+    width:25px;
+    height:auto;
+}
+
+.navbar  ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    align-items: center;
+}
+.navbar ul li a{
+    text-decoration: none;
+    font-size: .8rem;
+    color: black;
+}
+
+.navbar .test .content
+{
+    width: 100%;
+    height:300px;
+    background-color: #f2f2f2;
+    display:none;
+    position: absolute;
+    transition: all 3s ease-in-out;
+    left: 0;
+    z-index: 2;
+}
+
+.content p {
+    padding: 2rem;
+}
+.navbar .test:hover .content{
+    display:block;
+}
+
+.emi{
+    display: flex;
+    width:100%;
+    padding:20px;
+    font-size:.9rem;
+    vertical-align: center;
+    justify-content: center;
+    margin-top:45px;
+}
+
+.emi span{
+    color:rgb(0, 106, 255);
+}
+
+.mac{
+    height:670px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.mac img{
+    width:3200px;
+    max-width:none;
+    height:auto;    
+    position: absolute;
+}
+
+/* macbook iphone and ipad use same style section which is called through common selector */
+.text  {
+    position: absolute;
+    color:black;
+    text-align: center;
+    top:30px;
+    line-height: 1.2;
+}
+
+h2{
+    font-size:3rem;
+}
+h3{
+    font-size:1.5rem;
+    font-weight:normal;
+}
+
+
+.text button{
+    padding:10px 20px;
+    border-radius: 25px;
+    font-size:1.2rem;
+    border:2px solid rgb(0, 128, 255);
+    background-color:transparent;
+    color:rgb(0,128,255);
+    margin-right:15px;
+}
+
+.text button:hover{
+    background-color:rgb(0,128,255);
+    color:white;
+}
+
+.iphone{
+    height:670px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    margin-top:15px;
+}
+
+.iphone img{
+    width:3200px;
+    max-width:none;
+    height:auto;    
+    position: absolute;
+}
+
+.ipad{
+    height:670px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    margin-top:15px;
+}
+
+.ipad img{
+    width:3200px;
+    max-width:none;
+    height:auto;    
+    position: absolute;
+}
+
+.hold{
+    width:100%;
+    height:auto;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.banner{
+    height:auto;
+    width:3200px;
+    display:flex;
+    justify-content: center;
+    align-items: center;    
+    overflow: hidden;
+    margin-top:10px;
+    flex-wrap: wrap;
+}
+.banner .image{
+    width:50%;
+    height:500px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 5px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.banner .image .text{
+    position: absolute;
+    color:white;
+    text-align: center;
+}
+
+.banner .image .text h2{
+    font-size:2rem;
+}
+.banner .image .text p{
+    font-size:1.2rem;
+}
+.banner .image .text button{
+    padding:5px 10px;
+    border-radius: 25px;
+    font-size:1rem;
+    border:2px solid rgb(0, 128, 255);
+    background-color:transparent;
+    color:rgb(0,128,255);
+    margin-right:15px;
+}
+
+.banner .image .text button:hover{
+    background-color:rgb(0,128,255);
+    color:white;
+}
+
+.banner .image .a, .banner .image .b{
+    position: absolute;
+    top:300px;
+}
+
+.banner .image .c h2, .c p,.f h2, .f p{
+    color:black;
+}
+.banner img{
+    height:100%;
+    width:100%;
+    object-fit: cover;
+}
+
+.footer{
+    display:flex;
+    width:100%;
+    height:auto;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(228, 228, 228);
+}
+
+.footer .content{
+    width:1000px;
+    font-size: .7rem;
+    color:rgb(110, 109, 109);
+    height: 300px;
+    overflow: visible;
+    margin-top:20px;
+}
+
+.footer .content p{
+    margin:-30px;
+}
+
+.flinkcontainer{
+    background-color: rgb(228,228,228);
+    display: flex;
+    width:100%;
+    height:auto;
+    justify-content: center;
+}
+
+.footerlink{
+    width:1000px;
+    height:400px;
+    display:flex;
+}
+
+.flink{
+    width:20%;
+    gap:10px;
+    justify-content: left;
+    padding:10px;
+    font-size:.7rem;
+    color:rgb(110, 109, 109);
+    display: flex;
+    flex-direction: column;
+}
+
+.flink a{
+    color:rgb(110, 109, 109);
+    text-decoration:none;
+}
+.flink b{
+    color:black;
+}
+
+.footer1{
+    display:flex;
+    width:100%;
+    height:auto;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(228, 228, 228);
+}
+
+.footer1 .content1{
+    width:1000px;
+    font-size: .7rem;
+    color:rgb(110, 109, 109);
+    height: 100px;
+    overflow: visible;
+    margin-top:20px;
+}
+
+.ccnav ul{
+    list-style: none;
+}
+
+.ccnav li{
+    display: inline-block;
+    margin-right:140px;
+}
